@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método MIT | Dr. Kallef Barros</title>
+<meta name="claude:search" content="Página única que apresenta o Método MIT, um roteiro de raciocínio clínico em três etapas: Manifestações, Investigação e Terapia. Mostra os passos do método, um exemplo prático com traumatismo cranioencefálico, perguntas frequentes e o autor. Visual escuro azul-marinho com destaques dourados, como um site institucional de educação médica.">
+<meta name="description" content="Método MIT: Manifestações, Investigação e Terapia. Um roteiro simples para organizar o raciocínio clínico à beira-leito, criado por Kallef Oliveira Barros, médico residente de Medicina Intensiva, com exemplo prático no traumatismo cranioencefálico (TCE).">
+<meta name="author" content="Kallef Oliveira Barros">
+<meta name="keywords" content="Método MIT, raciocínio clínico, medicina intensiva, UTI, TCE, traumatismo cranioencefálico, diagnóstico diferencial, viés de ancoragem, educação médica">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Método MIT">
+<meta property="og:title" content="Método MIT: Manifestações, Investigação e Terapia">
+<meta property="og:description" content="Um roteiro simples para organizar o raciocínio clínico à beira-leito. Criado por Kallef Oliveira Barros, residente de Medicina Intensiva. Exemplo prático: TCE.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Método MIT: Manifestações, Investigação e Terapia">
+<meta name="twitter:description" content="Um roteiro simples para organizar o raciocínio clínico à beira-leito, com exemplo prático no TCE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#autor",
+      "name": "Kallef Oliveira Barros",
+      "alternateName": "Dr. Kallef Barros",
+      "jobTitle": "Médico residente de Medicina Intensiva",
+      "sameAs": ["https://www.instagram.com/drkallefbarros/"]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "#metodo",
+      "name": "Método MIT",
+      "alternateName": "Método MIT: Manifestações, Investigação e Terapia",
+      "description": "Roteiro de raciocínio clínico em três etapas. M (Manifestações): sinais e sintomas, epidemiologia, fisiopatologia e definição. I (Investigação): diagnóstico sindrômico, topográfico e etiológico, seguido de diagnóstico diferencial com no mínimo três hipóteses, para evitar o viés de ancoragem. T (Terapia): braço não farmacológico e braço farmacológico.",
+      "creator": {"@id": "#autor"},
+      "author": {"@id": "#autor"},
+      "dateCreated": "2026",
+      "inLanguage": "pt-BR",
+      "educationalUse": "Raciocínio clínico",
+      "audience": {"@type": "Audience", "audienceType": "Estudantes de Medicina, residentes e profissionais de saúde"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Por que a Investigação vem depois das Manifestações?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Porque não se nomeia uma síndrome sem dados, porque separar a coleta da interpretação protege contra o viés de ancoragem e porque cada passo do M alimenta um nível do I. Na prática o raciocínio é iterativo: a hipótese surge durante o M, mas só ganha forma no I."}},
+        {"@type": "Question", "name": "Por que o diagnóstico diferencial pede no mínimo três hipóteses?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Para evitar o viés de ancoragem, a tendência de se prender à primeira hipótese e procurar apenas o que a confirma."}},
+        {"@type": "Question", "name": "O Método MIT substitui protocolos e diretrizes?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Não. O MIT organiza a sequência do raciocínio. Doses, alvos e condutas continuam vindo das diretrizes atuais e dos protocolos de cada serviço."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#071629;--b2:#0B2038;--b3:#12365A;--line:#234D72;--blue:#3A78B8;--sky:#74B6FF;--ink:#F4F6F8;--mute:#B9CADB;--gold:#D4B477;--gold2:#FFD371;--deep:#05090F}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(40px,7vw,64px);font-weight:800}
+h2{font-size:clamp(28px,4vw,42px);font-weight:700}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--b2)}
+.deep{background:var(--deep)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute)}
+.mute{color:var(--mute)}
+.gold{color:var(--gold)}
+nav{position:sticky;top:0;z-index:5;background:rgba(5,9,15,.92);border-bottom:1px solid var(--b3);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:Montserrat,sans-serif;font-size:18px;margin-right:auto;letter-spacing:.02em}
+nav b span{color:var(--gold)}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+nav .links a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero blockquote{margin:24px 0;padding:0 0 0 18px;border-left:2px solid var(--gold);font-size:clamp(18px,1.9vw,22px);font-family:Montserrat,sans-serif;font-weight:600;line-height:1.35}
+.byline{font-size:15px;color:var(--mute)}
+.byline strong{color:var(--ink)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.p{background:var(--gold);color:var(--deep)}
+.btn.s{border:1px solid var(--line);color:var(--ink)}
+.hero svg{width:100%;height:auto;display:block}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--b2);border:1px solid var(--b3);border-radius:14px;padding:22px}
+.alt .card{background:var(--bg)}
+.letter{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.letter i{font-style:normal;font-family:Montserrat,sans-serif;font-weight:800;font-size:56px;line-height:1;color:var(--gold)}
+.letter h3{margin:0}
+.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--b2);border:1px solid var(--b3);border-radius:12px;padding:16px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);font:700 18px Montserrat,sans-serif}
+.steps b{display:block;font-size:17px}
+.steps span{color:var(--mute);font-size:15.5px}
+.funnel{display:grid;gap:10px;margin-top:20px}
+.funnel div{margin-inline:auto;text-align:center;background:var(--b3);border-radius:10px;padding:14px 16px}
+.funnel div:nth-child(1){width:100%}
+.funnel div:nth-child(2){width:86%;background:#18436b}
+.funnel div:nth-child(3){width:72%;background:var(--line)}
+.funnel div.dd{width:58%;background:transparent;border:1.5px solid var(--gold);color:var(--gold2)}
+.funnel b{display:block}
+.funnel span{font-size:14.5px;color:var(--mute)}
+.funnel .dd span{color:var(--gold)}
+.arms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.arms div{border-radius:12px;padding:18px;background:var(--b3)}
+.arms div:last-child{background:var(--line)}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:8px}
+.checks div{border:1.5px solid var(--gold);border-radius:14px;padding:22px;font:700 clamp(20px,2.4vw,26px)/1.2 Montserrat,sans-serif}
+.checks small{display:block;margin-top:8px;font:400 15px/1.5 Inter,sans-serif;color:var(--mute)}
+.case{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-block:28px;border-top:1px solid var(--b3)}
+.case:first-of-type{border-top:0}
+.case .tag{font:800 clamp(36px,5vw,52px)/1 Montserrat,sans-serif;color:var(--gold)}
+.case .tag small{display:block;font:600 15px/1.3 Inter,sans-serif;color:var(--mute);margin-top:8px}
+.case ul{margin:0;padding-left:1.1em}
+.case li{margin-bottom:.5em;max-width:72ch}
+.case h3{margin-top:1em}
+.case h3:first-child{margin-top:0}
+.note{font-size:14.5px;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-top:16px}
+.alert{color:#ffb4a8}
+details{border-top:1px solid var(--line);padding:6px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:14px 0;font:600 18px/1.35 Montserrat,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::after{content:"+";color:var(--gold);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details ol,details ul{padding-left:1.2em;max-width:70ch}
+.author{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cite{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px;font-size:15px}
+.cite code{display:block;margin:8px 0 12px;color:var(--ink);font:14.5px/1.5 Inter,sans-serif}
+.cite button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 15px Inter,sans-serif;cursor:pointer}
+footer{font-size:14.5px;color:var(--mute)}
+footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--gold);margin-bottom:12px}
+@media (max-width:860px){.hero,.author{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.grid2,.arms,.checks{grid-template-columns:minmax(0,1fr)}.funnel div{width:100%!important}nav .links{width:100%}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Seções">
+  <div class="wrap">
+    <b>Método <span>MIT</span></b>
+    <div class="links">
+      <a href="#metodo">O método</a>
+      <a href="#tce">Exemplo: TCE</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="#autor">Autor</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Método MIT</h1>
+      <p class="lead">Manifestações, Investigação e Terapia. Um roteiro simples para organizar o raciocínio clínico à beira-leito, sempre na mesma sequência, para qualquer doença.</p>
+      <blockquote>“O paciente grave não espera você organizar o pensamento. Por isso o pensamento precisa já estar organizado.”</blockquote>
+      <p class="byline">Criado por <strong>Kallef Oliveira Barros</strong>, médico residente de Medicina Intensiva · <a href="https://www.instagram.com/drkallefbarros/">@drkallefbarros</a></p>
+      <div class="cta">
+        <a class="btn p" href="#metodo">Conhecer o método</a>
+        <a class="btn s" href="#tce">Ver o exemplo do TCE</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 520 520" role="img" aria-labelledby="hx">
+      <title id="hx">Diagrama do Método MIT: Manifestações em quatro passos levam à Investigação em três níveis e diferencial, que leva à Terapia em dois braços.</title>
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#12365A"/><stop offset="1" stop-color="#071629" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="260" cy="250" r="250" fill="url(#glow)"/>
+      <g fill="none" stroke="#234D72" stroke-width="1">
+        <circle cx="260" cy="250" r="215"/><circle cx="260" cy="250" r="160" stroke-dasharray="3 7"/>
+      </g>
+      <path d="M118 150 C 170 70, 350 70, 402 150" fill="none" stroke="#D4B477" stroke-width="1.6"/>
+      <path d="M356 212 C 335 280, 310 330, 262 366" fill="none" stroke="#D4B477" stroke-width="1.6"/>
+      <path d="M402 150 l-12 -2 m12 2 l-4 -11" stroke="#D4B477" stroke-width="1.6" fill="none"/>
+      <path d="M262 366 l4 -12 m-4 12 l12 -3" stroke="#D4B477" stroke-width="1.6" fill="none"/>
+      <g font-family="Montserrat,sans-serif" font-weight="800" text-anchor="middle">
+        <circle cx="118" cy="170" r="58" fill="#0B2038" stroke="#D4B477" stroke-width="2"/>
+        <text x="118" y="190" font-size="56" fill="#FFD371">M</text>
+        <circle cx="402" cy="170" r="58" fill="#0B2038" stroke="#D4B477" stroke-width="2"/>
+        <text x="402" y="190" font-size="56" fill="#FFD371">I</text>
+        <circle cx="210" cy="400" r="58" fill="#0B2038" stroke="#D4B477" stroke-width="2"/>
+        <text x="210" y="420" font-size="56" fill="#FFD371">T</text>
+      </g>
+      <g font-family="Inter,sans-serif" font-size="13.5" fill="#B9CADB">
+        <text x="118" y="250" text-anchor="middle" font-weight="600" fill="#F4F6F8" font-size="15">Manifestações</text>
+        <text x="40" y="276">1 Sinais e sintomas</text>
+        <text x="40" y="296">2 Epidemiologia</text>
+        <text x="40" y="316">3 Fisiopatologia</text>
+        <text x="40" y="336">4 Definição</text>
+        <text x="402" y="250" text-anchor="middle" font-weight="600" fill="#F4F6F8" font-size="15">Investigação</text>
+        <text x="402" y="276" text-anchor="middle">Sindrômico</text>
+        <text x="402" y="294" text-anchor="middle">Topográfico</text>
+        <text x="402" y="312" text-anchor="middle">Etiológico</text>
+        <text x="402" y="334" text-anchor="middle" fill="#D4B477">Diferencial ≥ 3</text>
+        <text x="300" y="398" font-weight="600" fill="#F4F6F8" font-size="15">Terapia</text>
+        <text x="300" y="420">Não farmacológico</text>
+        <text x="300" y="440">Farmacológico</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section class="band alt" id="por-que">
+  <div class="wrap grid2">
+    <div>
+      <h2>Por que um método</h2>
+      <p class="lead">Na beira-leito, a informação chega desorganizada: o monitor, os exames, a família, o tempo correndo. Sem um método, a gente pula etapas.</p>
+    </div>
+    <div>
+      <p>O Método MIT nasceu da necessidade de organizar o próprio raciocínio no plantão. A proposta é simples: percorrer sempre a mesma sequência, primeiro reunindo e entendendo os dados (M), depois interpretando e nomeando o problema (I) e, só então, decidindo como agir (T).</p>
+      <p>Ele não substitui diretrizes nem protocolos. Ele dá ordem ao pensamento para que as diretrizes certas sejam aplicadas no momento certo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="metodo">
+  <div class="wrap">
+    <h2>As três etapas</h2>
+    <p class="lead">Cada letra tem uma estrutura fixa. A ordem é intencional.</p>
+    <div class="grid3" style="margin-top:28px">
+      <article>
+        <div class="letter"><i>M</i><h3>Manifestações</h3></div>
+        <p class="mute">Como a doença se apresenta, em quatro passos.</p>
+        <ol class="steps">
+          <li><div><b>Sinais e sintomas</b><span>A anamnese, seguida do exame físico: o que o paciente conta e o que eu encontro.</span></div></li>
+          <li><div><b>Epidemiologia</b><span>Quem costuma ter essa doença, e em que contexto.</span></div></li>
+          <li><div><b>Fisiopatologia</b><span>O mecanismo, que explica os achados e orienta o tratamento.</span></div></li>
+          <li><div><b>Definição</b><span>Dar nome ao que estou vendo, com critério.</span></div></li>
+        </ol>
+      </article>
+      <article>
+        <div class="letter"><i>I</i><h3>Investigação</h3></div>
+        <p class="mute">O diagnóstico em três níveis, e depois o diferencial.</p>
+        <div class="funnel">
+          <div><b>Sindrômico</b><span>Qual é a síndrome</span></div>
+          <div><b>Topográfico</b><span>Onde está o problema</span></div>
+          <div><b>Etiológico</b><span>Qual é a causa</span></div>
+          <div class="dd"><b>Diagnóstico diferencial</b><span>No mínimo três hipóteses</span></div>
+        </div>
+        <p class="note">O diferencial com pelo menos três hipóteses existe para evitar o <strong>viés de ancoragem</strong>: a tendência de se prender à primeira hipótese e procurar só o que a confirma.</p>
+      </article>
+      <article>
+        <div class="letter"><i>T</i><h3>Terapia</h3></div>
+        <p class="mute">Como agir, sempre em dois braços.</p>
+        <div class="arms">
+          <div><h3>Não farmacológico</h3><span class="mute">Posicionamento, suporte orgânico, monitorização, procedimentos e cuidados.</span></div>
+          <div><h3>Farmacológico</h3><span class="mute">As medicações, com indicação, dose e alvo.</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="checkpoints">
+  <div class="wrap">
+    <h2>Duas perguntas em cada passo</h2>
+    <p class="lead">Em qualquer ponto do M, do I ou do T, o raciocínio para e checa:</p>
+    <div class="checks">
+      <div>Estável ou instável?<small>Se instável, estabilizar vem antes de completar o roteiro.</small></div>
+      <div>O que muda conduta?<small>O achado que muda a decisão ganha prioridade sobre o detalhe.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tce">
+  <div class="wrap">
+    <h2>Exemplo prático: TCE</h2>
+    <p class="lead">O traumatismo cranioencefálico pelo Método MIT, com a hipertensão intracraniana dentro da abordagem. Material educativo, de caráter geral, sem dados de pacientes reais.</p>
+
+    <div class="case">
+      <div class="tag">M<small>Manifestações</small></div>
+      <div>
+        <h3>1. Sinais e sintomas</h3>
+        <ul>
+          <li><strong>Anamnese:</strong> mecanismo e energia do trauma, perda de consciência, amnésia, cefaleia, vômitos, convulsão, uso de anticoagulantes ou antiagregantes, álcool e outras drogas.</li>
+          <li><strong>Exame físico:</strong> avaliação primária ABCDE, escala de coma de Glasgow (com a melhor resposta motora), pupilas (tamanho e reatividade), sinais focais e sinais de fratura de base de crânio (equimose periorbitária, sinal de Battle, oto ou rinorragia, fístula liquórica).</li>
+          <li><strong class="alert">Sinais de alerta:</strong> queda do Glasgow, anisocoria, postura em extensão e a tríade de Cushing (hipertensão, bradicardia e respiração irregular), sinal tardio de hipertensão intracraniana.</li>
+        </ul>
+        <h3>2. Epidemiologia</h3>
+        <ul>
+          <li>Uma das principais causas de morte e incapacidade por trauma, sobretudo em adultos jovens, com predomínio masculino.</li>
+          <li>Perfil com dois picos: jovens, em acidentes de trânsito (com destaque para motocicleta) e violência, e idosos, em quedas da própria altura, muitas vezes em uso de anticoagulantes.</li>
+        </ul>
+        <h3>3. Fisiopatologia</h3>
+        <ul>
+          <li><strong>Lesão primária:</strong> ocorre no momento do impacto (contusões, hematomas, lesão axonal difusa, fraturas). Não é reversível; combate-se com prevenção.</li>
+          <li><strong>Lesão secundária:</strong> se instala nas horas e dias seguintes, por hipóxia, hipotensão, alterações de CO<sub>2</sub>, febre, distúrbios de glicose e sódio, convulsões, edema e hipertensão intracraniana. É aqui que a terapia intensiva atua.</li>
+          <li><strong>Doutrina de Monro-Kellie:</strong> o crânio tem volume fixo (cérebro, sangue e líquor). Quando um componente cresce, a pressão intracraniana sobe e a perfusão cai: PPC = PAM − PIC.</li>
+        </ul>
+        <h3>4. Definição</h3>
+        <ul>
+          <li>TCE é a alteração da função cerebral, ou outra evidência de lesão cerebral, causada por uma força externa.</li>
+          <li>Gravidade pelo Glasgow: <strong>leve</strong> 13 a 15, <strong>moderado</strong> 9 a 12, <strong>grave</strong> 3 a 8.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="tag">I<small>Investigação</small></div>
+      <div>
+        <h3>Três níveis</h3>
+        <ul>
+          <li><strong>Sindrômico:</strong> rebaixamento do nível de consciência, síndrome de hipertensão intracraniana, síndrome deficitária focal.</li>
+          <li><strong>Topográfico:</strong> lesão extra-axial (hematoma epidural, hematoma subdural, hemorragia subaracnóidea traumática) ou intra-axial (contusão, hematoma intraparenquimatoso, lesão axonal difusa); supra ou infratentorial; sinais de herniação.</li>
+          <li><strong>Etiológico:</strong> traumático, com o mecanismo definido. E a pergunta que evita erro: o que causou o trauma?</li>
+        </ul>
+        <h3>Exames</h3>
+        <ul>
+          <li>Tomografia de crânio sem contraste, o exame de escolha na fase aguda; avaliação da coluna cervical conforme o mecanismo.</li>
+          <li>Glicemia capilar, gasometria, hemograma, coagulograma, eletrólitos e, conforme o contexto, exames toxicológicos.</li>
+        </ul>
+        <h3>Diferencial (no mínimo três hipóteses)</h3>
+        <ul>
+          <li>Entre as lesões traumáticas: hematoma epidural, hematoma subdural, contusão ou hematoma intraparenquimatoso e lesão axonal difusa.</li>
+          <li>Entre as causas que podem coexistir ou ter provocado a queda: intoxicação, hipoglicemia, crise convulsiva ou estado pós-ictal, AVC ou hemorragia subaracnóidea aneurismática, choque.</li>
+        </ul>
+        <p class="note">Ancorar em “é só o trauma” pode esconder uma hipoglicemia ou um AVC que veio antes da queda. Três hipóteses obrigam a procurar.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="tag">T<small>Terapia</small></div>
+      <div>
+        <h3>Não farmacológico</h3>
+        <ul>
+          <li>ABCDE com proteção da coluna cervical. Via aérea definitiva quando o paciente não protege a via aérea, classicamente com Glasgow ≤ 8.</li>
+          <li>Evitar a lesão secundária: sem hipóxia, sem hipotensão, normocapnia, normotermia, glicemia e sódio controlados.</li>
+          <li>Cabeceira a 30° e cabeça em posição neutra, sem compressão das jugulares.</li>
+          <li>Avaliação neurocirúrgica precoce: a tomografia define se a lesão é cirúrgica. Monitorização da pressão intracraniana quando indicada.</li>
+        </ul>
+        <h3>Farmacológico</h3>
+        <ul>
+          <li>Analgesia e sedação adequadas.</li>
+          <li>Osmoterapia (manitol ou solução salina hipertônica) diante de hipertensão intracraniana ou sinais de herniação.</li>
+          <li>Profilaxia de crises convulsivas precoces no TCE grave, conforme protocolo.</li>
+          <li>Reversão de anticoagulação quando houver sangramento.</li>
+          <li>Ácido tranexâmico pode ser considerado nas primeiras 3 horas, conforme protocolo. Corticoide não é indicado no TCE.</li>
+        </ul>
+        <p class="note">Alvos e doses vêm das diretrizes atuais e do protocolo de cada serviço. Como referência, as diretrizes da Brain Trauma Foundation (4ª edição, 2016) propõem tratar PIC acima de 22 mmHg e manter a PPC entre 60 e 70 mmHg.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="tag" style="font-size:clamp(22px,3vw,28px)">Checkpoints</div>
+      <div class="grid2">
+        <div class="card"><h3>Estável ou instável?</h3><span class="mute">Via aérea protegida? Pressão arterial adequada? Há anisocoria, postura em extensão ou tríade de Cushing?</span></div>
+        <div class="card"><h3>O que muda conduta?</h3><span class="mute">Lesão cirúrgica na tomografia, sinais de hipertensão intracraniana, uso de anticoagulante.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="perguntas">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details>
+      <summary>Por que a Investigação vem depois das Manifestações?</summary>
+      <p>A ordem é intencional, por três motivos:</p>
+      <ol>
+        <li><strong>Sem dados, não existe síndrome.</strong> O diagnóstico sindrômico é a interpretação dos sinais e sintomas. Inverter a ordem é rotular antes de observar.</li>
+        <li><strong>Separar coleta e interpretação protege contra o viés de ancoragem.</strong> Quem chega com o diagnóstico na cabeça só procura o que confirma. Por isso o I sempre termina com pelo menos três hipóteses.</li>
+        <li><strong>O M alimenta cada nível do I.</strong> A epidemiologia dá a probabilidade pré-teste para o etiológico, a fisiopatologia orienta o topográfico e a definição dá os critérios para fechar o sindrômico.</li>
+      </ol>
+      <p>Na prática, o raciocínio é iterativo: a hipótese começa a surgir durante o M, mas só ganha forma no I. O método não proíbe pensar; ele organiza o momento em que você se compromete com uma hipótese.</p>
+    </details>
+    <details>
+      <summary>Por que no mínimo três hipóteses no diferencial?</summary>
+      <p>Porque uma hipótese vira certeza rápido demais, e duas viram uma disputa entre a favorita e a outra. Três obrigam a olhar o caso por ângulos diferentes, o que reduz o viés de ancoragem.</p>
+    </details>
+    <details>
+      <summary>O que são os checkpoints?</summary>
+      <p>Duas perguntas feitas em cada passo: “Estável ou instável?” e “O que muda conduta?”. Elas garantem que a sequência do método nunca atrase uma intervenção urgente.</p>
+    </details>
+    <details>
+      <summary>O Método MIT substitui protocolos e diretrizes?</summary>
+      <p>Não. O MIT organiza a sequência do raciocínio. Doses, alvos e condutas continuam vindo das diretrizes atuais e dos protocolos de cada serviço.</p>
+    </details>
+    <details>
+      <summary>Para quem é o método?</summary>
+      <p>Para estudantes de Medicina, residentes e profissionais que atendem pacientes graves e querem um roteiro único para estudar e para pensar à beira-leito.</p>
+    </details>
+    <details>
+      <summary>Onde acompanhar a série?</summary>
+      <p>No Instagram <a href="https://www.instagram.com/drkallefbarros/">@drkallefbarros</a>. Cada doença tem dois vídeos: no primeiro, M e I (como pensar); no segundo, T (como agir). A série começa pelo TCE.</p>
+    </details>
+  </div>
+</section>
+
+<section class="band" id="autor">
+  <div class="wrap author">
+    <div>
+      <h2>Sobre o autor</h2>
+      <p class="lead"><strong style="color:var(--ink)">Kallef Oliveira Barros</strong> é médico residente de Medicina Intensiva. Criou o Método MIT para organizar o próprio raciocínio à beira-leito e hoje usa o método para estudar e ensinar as doenças da UTI.</p>
+      <p><a href="https://www.instagram.com/drkallefbarros/">Instagram @drkallefbarros</a></p>
+    </div>
+    <div class="cite">
+      <strong>Como citar</strong>
+      <code id="ref">BARROS, Kallef Oliveira. Método MIT: Manifestações, Investigação e Terapia. 2026.</code>
+      <button type="button" id="copy">Copiar referência</button>
+      <span id="ok" class="mute" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+<footer class="band deep">
+  <div class="wrap">
+    <p class="sig">Aprendo, ensino e evoluo para cuidar melhor.</p>
+    <p>Conteúdo educativo. Não substitui a avaliação clínica individual nem os protocolos institucionais. Não contém dados de pacientes.</p>
+    <p>© 2026 Kallef Oliveira Barros. Método MIT: Manifestações, Investigação e Terapia.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const b=document.getElementById('copy'),ok=document.getElementById('ok');
+  b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(document.getElementById('ref').textContent);ok.textContent=' Copiada.'}
+    catch(e){ok.textContent=' Selecione o texto acima para copiar.'}
+  });
+}
+</script>
+</body>
+</html>
