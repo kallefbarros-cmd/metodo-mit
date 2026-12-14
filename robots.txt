@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kallefbarros-cmd.github.io/metodo-mit/sitemap.xml
+Sitemap: https://metodomit.com.br/sitemap.xml
