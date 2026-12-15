@@ -48,7 +48,9 @@
       "url": "https://metodomit.com.br/",
       "name": "Método MIT",
       "alternateName": "Método MIT: Manifestações, Investigação e Terapia",
-      "description": "Roteiro de raciocínio clínico em três etapas. M (Manifestações): sinais e sintomas, epidemiologia, fisiopatologia e definição. I (Investigação): diagnóstico sindrômico, topográfico e etiológico, seguido de diagnóstico diferencial com no mínimo três hipóteses, para evitar o viés de ancoragem. T (Terapia): braço não farmacológico e braço farmacológico.",
+      "description": "Roteiro de raciocínio clínico em três etapas. M (Manifestações): sinais e sintomas, epidemiologia, fisiopatologia e hipótese inicial. I (Investigação): confirmação por definições e critérios, diagnóstico sindrômico, topográfico e etiológico e diagnóstico diferencial com no mínimo três hipóteses, para evitar o viés de ancoragem. T (Terapia): braço não farmacológico e braço farmacológico. Três checkpoints de decisão e um pulso de estabilidade após M1, M4, I e T.",
+      "version": "2.1",
+      "dateModified": "2026-12-14",
       "creator": {"@id": "https://metodomit.com.br/#autor"},
       "author": {"@id": "https://metodomit.com.br/#autor"},
       "dateCreated": "2026",
@@ -60,7 +62,9 @@
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "Por que a Investigação vem depois das Manifestações?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Porque não se nomeia uma síndrome sem dados, porque separar a coleta da interpretação protege contra o viés de ancoragem e porque cada passo do M alimenta um nível do I. Na prática o raciocínio é iterativo: a hipótese surge durante o M, mas só ganha forma no I."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "Porque não se nomeia uma síndrome sem dados, porque separar a coleta da interpretação protege contra o viés de ancoragem e porque o M entrega ao I uma hipótese inicial para confirmar ou derrubar. Na prática o raciocínio é iterativo: a hipótese surge durante o M, mas só ganha forma no I."}},
+        {"@type": "Question", "name": "O que é o pulso de estabilidade do Método MIT?",
+         "acceptedAnswer": {"@type": "Answer", "text": "É a pergunta Estável? Se não: estabilize e volte., sempre igual, que toca o raciocínio após M1, após M4, após I e após T e pode ser acionada a qualquer momento. Cada tema define a instabilidade em números."}},
         {"@type": "Question", "name": "Por que o diagnóstico diferencial pede no mínimo três hipóteses?",
          "acceptedAnswer": {"@type": "Answer", "text": "Para evitar o viés de ancoragem, a tendência de se prender à primeira hipótese e procurar apenas o que a confirma."}},
         {"@type": "Question", "name": "O Método MIT substitui protocolos e diretrizes?",
@@ -183,11 +187,32 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
 .ddx .top{border-color:var(--gold)}
 .ddx b{display:block;margin-bottom:4px}.ddx span{font-size:14.5px;color:var(--mute)}
 .ddx em{display:inline-block;margin-top:8px;font-style:normal;font-size:13px;font-weight:600;color:var(--deep);background:var(--gold);border-radius:999px;padding:2px 10px}
+.funnel .conf{width:100%!important;background:transparent;border:1.5px solid var(--gold)}
+.funnel .conf b{color:var(--gold2)}
+.funnel div:nth-child(2){width:100%}.funnel div:nth-child(3){width:86%;background:#18436b}.funnel div:nth-child(4){width:72%;background:var(--line)}
+.pulse{border:1.5px solid #ff6b5a;border-radius:14px;padding:22px;margin:8px 0 20px;background:rgba(255,107,90,.06)}
+.pulse .pq{font:700 clamp(22px,2.8vw,30px)/1.2 Montserrat,sans-serif;color:#ff6b5a;margin-bottom:10px}
+.nodes{display:flex;flex-wrap:wrap;gap:10px}
+.nodes span{border:1px solid #ff6b5a;color:#ff6b5a;border-radius:999px;padding:4px 14px;font-weight:600;font-size:14.5px}
+.checks{grid-template-columns:repeat(3,minmax(0,1fr))}
+.checks em{display:block;font:600 13.5px Inter,sans-serif;color:var(--gold);margin-bottom:6px}
+.pline{border-left:3px solid #ff6b5a;background:rgba(255,107,90,.07);border-radius:0 10px 10px 0;padding:10px 16px;max-width:none;font-size:15.5px}
+.pline b{color:#ff6b5a}.pline span{color:var(--mute)}
+.hyp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 16px}
+.hyp div{background:var(--b2);border:1px solid var(--b3);border-radius:12px;padding:14px;font-size:15px}
+.hyp em{display:block;font-style:normal;font-weight:700;color:var(--gold2);margin-bottom:6px}
+.susp{display:inline-block;border:1px dashed var(--gold);color:var(--gold2);border-radius:8px;padding:1px 10px;font-weight:600;margin-right:6px}
+.confirm{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:16px}
+.confirm .arrow{color:var(--gold)}.confirm .ok{background:var(--gold);color:var(--deep);border-radius:8px;padding:2px 12px;font-weight:700}
+.tag.cp{font-size:clamp(28px,3.4vw,36px)}.tag.cp small{color:var(--ink);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--b3);vertical-align:top}th{color:var(--gold);font-weight:600}
+.sig2{font:600 18px/1.4 Montserrat,sans-serif;color:var(--gold)}
 footer{font-size:14.5px;color:var(--mute)}
 footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--gold);margin-bottom:12px}
-@media (max-width:860px){.hero,.author,.scene,.fig2{grid-template-columns:minmax(0,1fr)}.ddx{grid-template-columns:repeat(2,minmax(0,1fr))}.vitals{grid-template-columns:repeat(3,minmax(0,1fr))}.fig2.ct figure{max-width:420px}.grid3{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.checks,.hyp{grid-template-columns:minmax(0,1fr)}.hero,.author,.scene,.fig2{grid-template-columns:minmax(0,1fr)}.ddx{grid-template-columns:repeat(2,minmax(0,1fr))}.vitals{grid-template-columns:repeat(3,minmax(0,1fr))}.fig2.ct figure{max-width:420px}.grid3{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.ddx,.vitals{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.arms,.checks{grid-template-columns:minmax(0,1fr)}.funnel div{width:100%!important}nav .links{width:100%}}
-</style>
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--b3)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--gold)}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
@@ -215,41 +240,46 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
         <a class="btn s" href="#tce">Ver o exemplo do TCE</a>
       </div>
     </div>
-    <svg viewBox="0 0 520 520" role="img" aria-labelledby="hx">
-      <title id="hx">Diagrama do Método MIT: Manifestações em quatro passos levam à Investigação em três níveis e diferencial, que leva à Terapia em dois braços.</title>
-      <defs>
-        <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#12365A"/><stop offset="1" stop-color="#071629" stop-opacity="0"/></radialGradient>
-      </defs>
-      <circle cx="260" cy="250" r="250" fill="url(#glow)"/>
-      <g fill="none" stroke="#234D72" stroke-width="1">
-        <circle cx="260" cy="250" r="215"/><circle cx="260" cy="250" r="160" stroke-dasharray="3 7"/>
-      </g>
-      <path d="M118 150 C 170 70, 350 70, 402 150" fill="none" stroke="#D4B477" stroke-width="1.6"/>
-      <path d="M356 212 C 335 280, 310 330, 262 366" fill="none" stroke="#D4B477" stroke-width="1.6"/>
-      <path d="M402 150 l-12 -2 m12 2 l-4 -11" stroke="#D4B477" stroke-width="1.6" fill="none"/>
-      <path d="M262 366 l4 -12 m-4 12 l12 -3" stroke="#D4B477" stroke-width="1.6" fill="none"/>
-      <g font-family="Montserrat,sans-serif" font-weight="800" text-anchor="middle">
-        <circle cx="118" cy="170" r="58" fill="#0B2038" stroke="#D4B477" stroke-width="2"/>
-        <text x="118" y="190" font-size="56" fill="#FFD371">M</text>
-        <circle cx="402" cy="170" r="58" fill="#0B2038" stroke="#D4B477" stroke-width="2"/>
-        <text x="402" y="190" font-size="56" fill="#FFD371">I</text>
-        <circle cx="210" cy="400" r="58" fill="#0B2038" stroke="#D4B477" stroke-width="2"/>
-        <text x="210" y="420" font-size="56" fill="#FFD371">T</text>
-      </g>
-      <g font-family="Inter,sans-serif" font-size="13.5" fill="#B9CADB">
-        <text x="118" y="250" text-anchor="middle" font-weight="600" fill="#F4F6F8" font-size="15">Manifestações</text>
-        <text x="40" y="276">1 Sinais e sintomas</text>
-        <text x="40" y="296">2 Epidemiologia</text>
-        <text x="40" y="316">3 Fisiopatologia</text>
-        <text x="40" y="336">4 Definição</text>
-        <text x="402" y="250" text-anchor="middle" font-weight="600" fill="#F4F6F8" font-size="15">Investigação</text>
-        <text x="402" y="276" text-anchor="middle">Sindrômico</text>
-        <text x="402" y="294" text-anchor="middle">Topográfico</text>
-        <text x="402" y="312" text-anchor="middle">Etiológico</text>
-        <text x="402" y="334" text-anchor="middle" fill="#D4B477">Diferencial ≥ 3</text>
-        <text x="300" y="398" font-weight="600" fill="#F4F6F8" font-size="15">Terapia</text>
-        <text x="300" y="420">Não farmacológico</text>
-        <text x="300" y="440">Farmacológico</text>
+    <svg viewBox="0 0 520 620" role="img" aria-labelledby="hx">
+      <title id="hx">Fluxo do Método MIT v2.1: Manifestações em quatro passos terminando na hipótese inicial, checkpoint 1, Investigação começando pela confirmação, checkpoint 2, Terapia em dois braços e checkpoint 3. Um fio vermelho de estabilidade toca as transições após M1, M4, I e T, e uma seta devolve ao M quando a terapia não funciona.</title>
+      <g font-family="Inter,sans-serif">
+        <path d="M44 590 C 6 590, 6 46, 44 46" fill="none" stroke="#D4B477" stroke-width="1.5" stroke-dasharray="5 6"/>
+        <path d="M44 46 l-10 -5 m10 5 l-9 6" stroke="#D4B477" stroke-width="1.5" fill="none"/>
+        <rect x="44" y="12" width="384" height="182" rx="14" fill="#0B2038" stroke="#234D72"/>
+        <circle cx="82" cy="46" r="22" fill="none" stroke="#D4B477" stroke-width="2"/>
+        <text x="82" y="54" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="24" fill="#FFD371">M</text>
+        <text x="116" y="52" font-weight="600" font-size="16" fill="#F4F6F8">Manifestações</text>
+        <g font-size="14" fill="#B9CADB">
+          <text x="70" y="94">M1 Sinais e sintomas</text>
+          <text x="70" y="119">M2 Epidemiologia</text>
+          <text x="70" y="144">M3 Fisiopatologia</text>
+          <text x="70" y="172" fill="#FFD371" font-weight="600">M4 Hipótese inicial</text>
+          <text x="232" y="172" fill="#D4B477">Suspeita: [doença]?</text>
+        </g>
+        <rect x="70" y="206" width="332" height="32" rx="16" fill="none" stroke="#D4B477"/>
+        <text x="236" y="227" text-anchor="middle" font-size="13.5" fill="#F4F6F8"><tspan fill="#D4B477" font-weight="700">CP1</tspan>  Qual a hipótese e qual a ameaça?</text>
+        <rect x="44" y="250" width="384" height="146" rx="14" fill="#0B2038" stroke="#234D72"/>
+        <circle cx="82" cy="284" r="22" fill="none" stroke="#D4B477" stroke-width="2"/>
+        <text x="82" y="292" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="24" fill="#FFD371">I</text>
+        <text x="116" y="290" font-weight="600" font-size="16" fill="#F4F6F8">Investigação</text>
+        <g font-size="14" fill="#B9CADB">
+          <text x="70" y="330" fill="#FFD371" font-weight="600">Confirmação: [doença] ✓</text>
+          <text x="70" y="355">Sindrômico · topográfico · etiológico</text>
+          <text x="70" y="380">Diferencial: no mínimo 3 hipóteses</text>
+        </g>
+        <rect x="70" y="408" width="332" height="32" rx="16" fill="none" stroke="#D4B477"/>
+        <text x="236" y="429" text-anchor="middle" font-size="13.5" fill="#F4F6F8"><tspan fill="#D4B477" font-weight="700">CP2</tspan>  O que muda a conduta?</text>
+        <rect x="44" y="452" width="384" height="96" rx="14" fill="#0B2038" stroke="#234D72"/>
+        <circle cx="82" cy="486" r="22" fill="none" stroke="#D4B477" stroke-width="2"/>
+        <text x="82" y="494" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="24" fill="#FFD371">T</text>
+        <text x="116" y="492" font-weight="600" font-size="16" fill="#F4F6F8">Terapia</text>
+        <text x="70" y="532" font-size="14" fill="#B9CADB">Não farmacológico · Farmacológico</text>
+        <rect x="70" y="560" width="332" height="32" rx="16" fill="none" stroke="#D4B477"/>
+        <text x="236" y="581" text-anchor="middle" font-size="13.5" fill="#F4F6F8"><tspan fill="#D4B477" font-weight="700">CP3</tspan>  Funcionou? Se não, refazer o MIT</text>
+        <line x1="462" y1="90" x2="462" y2="528" stroke="#ff6b5a" stroke-width="3"/>
+        <g fill="#ff6b5a"><circle cx="462" cy="90" r="7"/><circle cx="462" cy="167" r="7"/><circle cx="462" cy="376" r="7"/><circle cx="462" cy="528" r="7"/></g>
+        <g font-size="11.5" fill="#ff6b5a" font-weight="600"><text x="474" y="94">M1</text><text x="474" y="171">M4</text><text x="474" y="380">I</text><text x="474" y="532">T</text></g>
+        <text transform="translate(500 300) rotate(90)" text-anchor="middle" font-size="12.5" fill="#ff6b5a" font-weight="600">Estável? Se não: estabilize e volte.</text>
       </g>
     </svg>
   </div>
@@ -262,7 +292,8 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
       <p class="lead">Na beira-leito, a informação chega desorganizada: o monitor, os exames, a família, o tempo correndo. Sem um método, a gente pula etapas.</p>
     </div>
     <div>
-      <p>O Método MIT nasceu da necessidade de organizar o próprio raciocínio no plantão. A proposta é simples: percorrer sempre a mesma sequência, primeiro reunindo e entendendo os dados (M), depois interpretando e nomeando o problema (I) e, só então, decidindo como agir (T).</p>
+      <p>O Método MIT nasceu da necessidade de organizar o próprio raciocínio no plantão. A proposta é simples: percorrer sempre a mesma sequência. Primeiro, reunir e entender os dados até formular uma hipótese inicial (M). Depois, confirmar ou derrubar essa hipótese (I). Só então, decidir como agir (T).</p>
+      <p>Entre as etapas há três checkpoints de decisão e, ao longo de todo o caminho, um pulso de estabilidade, para que a sequência nunca atrase uma intervenção salvadora. E o MIT é um circuito: se a terapia não funcionou, o raciocínio volta ao começo.</p>
       <p>Ele não substitui diretrizes nem protocolos. Ele dá ordem ao pensamento para que as diretrizes certas sejam aplicadas no momento certo.</p>
     </div>
   </div>
@@ -271,7 +302,7 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
 <section class="band" id="metodo">
   <div class="wrap">
     <h2>As três etapas</h2>
-    <p class="lead">Cada letra tem uma estrutura fixa. A ordem é intencional.</p>
+    <p class="lead">Cada letra tem uma estrutura fixa. A ordem é intencional. Versão 2.1, de 14 de dezembro de 2026.</p>
     <div class="grid3" style="margin-top:28px">
       <article>
         <div class="letter"><i>M</i><h3>Manifestações</h3></div>
@@ -280,17 +311,18 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
           <li><div><b>Sinais e sintomas</b><span>A anamnese, seguida do exame físico: o que o paciente conta e o que eu encontro.</span></div></li>
           <li><div><b>Epidemiologia</b><span>Quem costuma ter essa doença, e em que contexto.</span></div></li>
           <li><div><b>Fisiopatologia</b><span>O mecanismo, que explica os achados e orienta o tratamento.</span></div></li>
-          <li><div><b>Definição</b><span>Dar nome ao que estou vendo, com critério.</span></div></li>
+          <li><div><b>Hipótese inicial</b><span>Três linhas: a suspeita principal, a que não posso perder e o que me faria mudar de ideia. Inclui a classificação clínica, ainda sem exames. É uma suspeita, não um diagnóstico confirmado.</span></div></li>
         </ol>
       </article>
       <article>
         <div class="letter"><i>I</i><h3>Investigação</h3></div>
-        <p class="mute">O diagnóstico em três níveis, e depois o diferencial.</p>
+        <p class="mute">Começa confirmando a hipótese, segue nos três níveis e termina no diferencial.</p>
         <div class="funnel">
+          <div class="conf"><b>Confirmação ✓</b><span>Definições e critérios: o “?” do M4 vira ✓</span></div>
           <div><b>Sindrômico</b><span>Qual é a síndrome</span></div>
           <div><b>Topográfico</b><span>Onde está o problema</span></div>
           <div><b>Etiológico</b><span>Qual é a causa</span></div>
-          <div class="dd"><b>Diagnóstico diferencial</b><span>No mínimo três hipóteses</span></div>
+          <div class="dd"><b>Diagnóstico diferencial</b><span>No mínimo três hipóteses, testando a que não posso perder e o que me faria mudar de ideia</span></div>
         </div>
         <p class="note">O diferencial com pelo menos três hipóteses existe para evitar o <strong>viés de ancoragem</strong>: a tendência de se prender à primeira hipótese e procurar só o que a confirma.</p>
       </article>
@@ -308,11 +340,16 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
 
 <section class="band alt" id="checkpoints">
   <div class="wrap">
-    <h2>Duas perguntas em cada passo</h2>
-    <p class="lead">Em qualquer ponto do M, do I ou do T, o raciocínio para e checa:</p>
+    <h2>Um pulso e três checkpoints</h2>
+    <div class="pulse">
+      <p class="pq">Estável? Se não: estabilize e volte.</p>
+      <p>O <strong>pulso de estabilidade</strong> é um fio vermelho, sempre igual, que toca quatro transições obrigatórias e pode ser acionado a qualquer momento. Cada tema define a instabilidade em números; “instável” genérico não vale.</p>
+      <div class="nodes"><span>após M1</span><span>após M4</span><span>após I</span><span>após T</span></div>
+    </div>
     <div class="checks">
-      <div>Estável ou instável?<small>Se instável, estabilizar vem antes de completar o roteiro.</small></div>
-      <div>O que muda conduta?<small>O achado que muda a decisão ganha prioridade sobre o detalhe.</small></div>
+      <div><em>CP1 · entre M e I</em>Qual a hipótese e qual a ameaça?<small>ABCDE e o que pode matar nos próximos minutos: ameaça, como reconhecer, intervenção e meta.</small></div>
+      <div><em>CP2 · entre I e T</em>O que muda a conduta?<small>O achado que muda a decisão ganha prioridade sobre o detalhe.</small></div>
+      <div><em>CP3 · após T</em>Funcionou?<small>Paciente manejado? Sucesso! Paciente não melhora? Refazemos o MIT.</small></div>
     </div>
   </div>
 </section>
@@ -352,6 +389,7 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
           <li><strong>Exame físico:</strong> ABCDE, escala de coma de Glasgow (com a melhor resposta motora), pupilas, sinais focais e sinais de fratura de base de crânio (equimose periorbitária, sinal de Battle, oto ou rinorragia, fístula liquórica).</li>
         </ul>
         <p class="incase"><b>No caso:</b> piora depois de um período em que conversava (o “intervalo lúcido”), midríase à direita, hipertensão com bradicardia (sinais de Cushing) e hipoxemia. São sinais de alerta de hipertensão intracraniana e herniação.</p>
+        <p class="pline"><b>Pulso de estabilidade (após M1):</b> Glasgow ≤ 8, SpO<sub>2</sub> &lt; 90%, PAS &lt; 110 mmHg ou anisocoria? <b>Se sim:</b> via aérea, oxigênio e pressão arterial agora, antes de seguir. <span>No caso: sim.</span></p>
 
         <h3>2. Epidemiologia</h3>
         <ul>
@@ -374,21 +412,49 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
         </div>
         <p class="incase"><b>No caso:</b> o impacto temporal pode fraturar o osso e romper a artéria meníngea média. O sangue se acumula entre o osso e a dura-máter, cresce, comprime o cérebro e empurra o úncus contra o III nervo craniano, o que explica a pupila dilatada do mesmo lado.</p>
 
-        <h3>4. Definição</h3>
-        <p>TCE é a alteração da função cerebral, ou outra evidência de lesão cerebral, causada por uma força externa. A gravidade é classificada pelo Glasgow:</p>
+        <h3>4. Hipótese inicial</h3>
+        <div class="hyp">
+          <div><em>Suspeita principal</em>TCE grave com lesão expansiva extra-axial à direita, provável hematoma epidural: impacto temporal, intervalo lúcido e midríase do mesmo lado.</div>
+          <div><em>A que não posso perder</em>Hemorragia intracraniana não traumática, como AVC hemorrágico ou hemorragia subaracnóidea aneurismática, que tenha causado a queda.</div>
+          <div><em>O que me faria mudar de ideia</em>Tomografia sem lesão expansiva (pensar em lesão axonal difusa, intoxicação ou estado pós-ictal) ou sangramento sem relação com o local do impacto.</div>
+        </div>
+        <p>Classificação clínica, ainda sem exames, pelo Glasgow:</p>
         <div class="gcs" role="img" aria-label="Escala de Glasgow de 3 a 15: grave de 3 a 8, moderado de 9 a 12, leve de 13 a 15. O caso, com Glasgow 7, está na faixa grave.">
           <div class="g" style="flex:6"><b>Grave</b><span>3 a 8</span></div>
           <div class="m" style="flex:4"><b>Moderado</b><span>9 a 12</span></div>
           <div class="l" style="flex:3"><b>Leve</b><span>13 a 15</span></div>
           <i style="left:calc((7 - 2.5) / 13 * 100%)">caso: 7</i>
         </div>
-        <p class="incase"><b>No caso:</b> TCE grave (Glasgow 7), com sinais de herniação.</p>
+        <p class="incase"><b>No caso:</b> <span class="susp">Suspeita: hematoma epidural?</span> TCE grave (Glasgow 7), com sinais de herniação.</p>
+        <p class="pline"><b>Pulso de estabilidade (após M4):</b> anisocoria nova, tríade de Cushing ou queda de 2 pontos ou mais no Glasgow? <b>Se sim:</b> cabeceira a 30° e osmoterapia enquanto segue para a tomografia.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="tag cp">CP1<small>Qual a hipótese e qual a ameaça?</small></div>
+      <div>
+        <p><strong>Hipótese:</strong> hematoma epidural temporal direito com herniação uncal. <strong>Ameaça:</strong> herniação, hipóxia e hipotensão, que podem matar nos próximos minutos.</p>
+        <table class="stack">
+          <thead><tr><th>Ameaça</th><th>Como reconhecer</th><th>Intervenção</th><th>Meta</th></tr></thead>
+          <tbody>
+            <tr><td>Via aérea</td><td>Glasgow 7, sem proteção da via aérea</td><td>Intubação em sequência rápida com estabilização cervical</td><td>Via aérea definitiva</td></tr>
+            <tr><td>Hipóxia</td><td>SpO<sub>2</sub> 90% em ar ambiente</td><td>Oxigênio e ventilação controlada</td><td>SpO<sub>2</sub> acima de 90% e PaCO<sub>2</sub> 35 a 45 mmHg</td></tr>
+            <tr><td>Hipotensão</td><td>PAS &lt; 110 mmHg (15 a 49 anos)</td><td>Cristaloide isotônico e controle de sangramentos</td><td>PAS ≥ 110 mmHg</td></tr>
+            <tr><td>Herniação</td><td>Anisocoria, Cushing, queda do Glasgow</td><td>Cabeceira a 30°, osmoterapia, hiperventilação breve como resgate</td><td>Ponte até a neurocirurgia</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
 
     <div class="case">
       <div class="tag">I<small>Investigação</small></div>
       <div>
+        <h3>Confirmação: definições e critérios</h3>
+        <ul>
+          <li><strong>TCE:</strong> alteração da função cerebral, ou outra evidência de lesão cerebral, causada por uma força externa.</li>
+          <li><strong>Hematoma epidural na tomografia:</strong> coleção hiperdensa biconvexa, em forma de lente, entre o osso e a dura-máter, que em geral não cruza as suturas e costuma acompanhar fratura no local do impacto.</li>
+        </ul>
+        <p class="confirm"><span class="susp">Suspeita: hematoma epidural?</span> <span class="arrow">→</span> <span class="ok">Confirmamos: hematoma epidural ✓</span></p>
         <div class="fig2 ct">
           <figure>
             <img loading="lazy" decoding="async" src="img/tc-hematoma-epidural.webp" width="664" height="806" alt="Tomografia de crânio simulada, corte axial: lesão hiperdensa biconvexa, em forma de lente, junto à tábua óssea temporal direita, comprimindo o ventrículo lateral e desviando a linha média.">
@@ -407,14 +473,23 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
             <p class="incase"><b>Na tomografia:</b> lesão hiperdensa biconvexa, em forma de lente, junto ao osso temporal direito, com compressão do ventrículo e desvio da linha média.</p>
           </div>
         </div>
-        <h3>Diferencial, com no mínimo três hipóteses</h3>
+        <h3>Diferenciais: testando a hipótese</h3>
         <div class="ddx">
           <div class="top"><b>Hematoma epidural</b><span>Lente biconvexa que não cruza suturas; intervalo lúcido clássico (nem sempre presente).</span><em>Mais provável</em></div>
           <div><b>Hematoma subdural agudo</b><span>Crescente que acompanha a convexidade e pode cruzar suturas.</span></div>
           <div><b>Contusão ou hematoma intraparenquimatoso</b><span>Lesão dentro do cérebro, frequentemente frontal ou temporal.</span></div>
           <div><b>Causa associada</b><span>Intoxicação, hipoglicemia (afastada: glicemia 118), crise convulsiva, AVC antes da queda.</span></div>
         </div>
+        <p class="incase"><b>Linhas 2 e 3 do M4, testadas:</b> a lesão é extra-axial, biconvexa e fica no local do impacto, o que afasta um sangramento não traumático como causa; e a tomografia mostra a lesão expansiva esperada, então não há motivo para mudar de ideia.</p>
         <p class="note">Ancorar em “é só o trauma” pode esconder uma hipoglicemia ou um AVC que veio antes da queda. Três hipóteses obrigam a procurar.</p>
+        <p class="pline"><b>Pulso de estabilidade (após I):</b> queda do Glasgow ou nova anisocoria durante a investigação? <b>Se sim:</b> não esperar mais exames: o paciente vai para o centro cirúrgico.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="tag cp">CP2<small>O que muda a conduta?</small></div>
+      <div>
+        <p>Hematoma epidural com desvio da linha média, em paciente com Glasgow abaixo de 9 e anisocoria: a conduta passa a ser drenagem cirúrgica urgente. Pelas diretrizes cirúrgicas da Brain Trauma Foundation (2006), o hematoma epidural acima de 30 cm³ deve ser drenado independentemente do Glasgow.</p>
       </div>
     </div>
 
@@ -444,14 +519,15 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
         </div>
         <p class="incase"><b>No caso:</b> intubação em sequência rápida com estabilização cervical, oxigenação adequada e normocapnia (hiperventilação só como medida breve de resgate diante de herniação), PAS mantida em pelo menos 110 mmHg, cabeceira a 30°, osmoterapia como ponte e neurocirurgia de urgência para drenagem do hematoma.</p>
         <p class="note">Alvos e doses vêm das diretrizes atuais e do protocolo de cada serviço. Como referência, a Brain Trauma Foundation (4ª edição, 2016) propõe PAS ≥ 110 mmHg entre 15 e 49 anos, tratar PIC acima de 22 mmHg e manter a PPC entre 60 e 70 mmHg.</p>
+        <p class="pline"><b>Pulso de estabilidade (após T):</b> PIC &gt; 22 mmHg, PPC &lt; 60 mmHg ou nova anisocoria? <b>Se sim:</b> escalonar a terapia e repetir a tomografia.</p>
       </div>
     </div>
 
     <div class="case">
-      <div class="tag" style="font-size:clamp(22px,3vw,28px)">Checkpoints</div>
-      <div class="grid2">
-        <div class="card"><h3>Estável ou instável?</h3><span class="mute">Instável: Glasgow 7, hipoxemia, anisocoria e Cushing. Estabilizar via aérea e hemodinâmica vem antes de qualquer outro passo.</span></div>
-        <div class="card"><h3>O que muda conduta?</h3><span class="mute">A tomografia com hematoma epidural e desvio da linha média: a conduta passa a ser cirúrgica e urgente.</span></div>
+      <div class="tag cp">CP3<small>Funcionou?</small></div>
+      <div>
+        <p>Depois da drenagem: Glasgow e pupilas seriados, PIC e PPC dentro das metas e tomografia de controle. Se o paciente não melhora, o raciocínio volta ao M: nova lesão, sangramento recorrente ou outra causa?</p>
+        <p class="sig2">Paciente manejado? Sucesso! Paciente não melhora? Refazemos o MIT!</p>
       </div>
     </div>
   </div>
@@ -466,7 +542,7 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
       <ol>
         <li><strong>Sem dados, não existe síndrome.</strong> O diagnóstico sindrômico é a interpretação dos sinais e sintomas. Inverter a ordem é rotular antes de observar.</li>
         <li><strong>Separar coleta e interpretação protege contra o viés de ancoragem.</strong> Quem chega com o diagnóstico na cabeça só procura o que confirma. Por isso o I sempre termina com pelo menos três hipóteses.</li>
-        <li><strong>O M alimenta cada nível do I.</strong> A epidemiologia dá a probabilidade pré-teste para o etiológico, a fisiopatologia orienta o topográfico e a definição dá os critérios para fechar o sindrômico.</li>
+        <li><strong>O M entrega ao I uma hipótese para testar.</strong> A epidemiologia dá a probabilidade pré-teste, a fisiopatologia orienta o topográfico e a hipótese inicial diz exatamente o que o I precisa confirmar ou derrubar.</li>
       </ol>
       <p>Na prática, o raciocínio é iterativo: a hipótese começa a surgir durante o M, mas só ganha forma no I. O método não proíbe pensar; ele organiza o momento em que você se compromete com uma hipótese.</p>
     </details>
@@ -476,7 +552,15 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
     </details>
     <details>
       <summary>O que são os checkpoints?</summary>
-      <p>Duas perguntas feitas em cada passo: “Estável ou instável?” e “O que muda conduta?”. Elas garantem que a sequência do método nunca atrase uma intervenção urgente.</p>
+      <p>São três perguntas de decisão em pontos fixos. CP1, entre M e I: “Qual a hipótese e qual a ameaça?”. CP2, entre I e T: “O que muda a conduta?”. CP3, após T: “Funcionou?”. Se não funcionou, refaz-se o MIT.</p>
+    </details>
+    <details>
+      <summary>O que é o pulso de estabilidade?</summary>
+      <p>É a pergunta “Estável? Se não: estabilize e volte.”, sempre igual, como um fio vermelho que toca o raciocínio após M1, após M4, após I e após T, e que pode ser acionada a qualquer momento. Como no ABCDE, o gatilho repetido vira hábito. Cada tema define a instabilidade em números.</p>
+    </details>
+    <details>
+      <summary>Por que a definição da doença saiu do M e foi para o I?</summary>
+      <p>Porque dar nome à doença antes de investigar favorece o fechamento precoce e a ancoragem. Desde a versão 2.1, o M termina com uma hipótese inicial, apresentada como suspeita, e o I começa confirmando essa hipótese com definições e critérios: o “?” do M4 vira ✓, ou dá lugar a um diferencial.</p>
     </details>
     <details>
       <summary>O Método MIT substitui protocolos e diretrizes?</summary>
@@ -502,7 +586,7 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
     </div>
     <div class="cite">
       <strong>Como citar</strong>
-      <code id="ref">BARROS, Kallef Oliveira. Método MIT: Manifestações, Investigação e Terapia. 2026.</code>
+      <code id="ref">BARROS, Kallef Oliveira. Método MIT: Manifestações, Investigação e Terapia. Versão 2.1. 2026.</code>
       <button type="button" id="copy">Copiar referência</button>
       <span id="ok" class="mute" aria-live="polite"></span>
     </div>
@@ -513,7 +597,7 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
   <div class="wrap">
     <p class="sig">Aprendo, ensino e evoluo para cuidar melhor.</p>
     <p>Conteúdo educativo. Não substitui a avaliação clínica individual nem os protocolos institucionais. Não contém dados de pacientes.</p>
-    <p>© 2026 Kallef Oliveira Barros. Método MIT: Manifestações, Investigação e Terapia.</p>
+    <p>© 2026 Kallef Oliveira Barros. Método MIT: Manifestações, Investigação e Terapia. Versão 2.1, de 14 de dezembro de 2026.</p>
   </div>
 </footer>
 
