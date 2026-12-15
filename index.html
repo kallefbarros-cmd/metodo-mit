@@ -154,12 +154,12 @@ details ol,details ul{padding-left:1.2em;max-width:70ch}
 .cite{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px;font-size:15px}
 .cite code{display:block;margin:8px 0 12px;color:var(--ink);font:14.5px/1.5 Inter,sans-serif}
 .cite button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 15px Inter,sans-serif;cursor:pointer}
-.scene{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;margin:28px 0 12px}
-.art{margin:0}.art svg{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--b3)}
+.scene{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;margin:28px 0 12px}
+.art{margin:0}.art img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--b3);aspect-ratio:16/7;object-fit:cover}
 figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
 .kicker{color:var(--gold);font-weight:600;margin:0 0 6px}
 .small{font-size:14px}
-.vitals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.vitals{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:16px 0}
 .vitals div{background:var(--b2);border:1px solid var(--b3);border-radius:10px;padding:10px 12px}
 .vitals dt{font-size:13px;color:var(--mute)}
 .vitals dd{margin:2px 0 0;font:700 19px/1.2 Montserrat,sans-serif}
@@ -185,7 +185,7 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
 .ddx em{display:inline-block;margin-top:8px;font-style:normal;font-size:13px;font-weight:600;color:var(--deep);background:var(--gold);border-radius:999px;padding:2px 10px}
 footer{font-size:14.5px;color:var(--mute)}
 footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--gold);margin-bottom:12px}
-@media (max-width:860px){.hero,.author,.scene,.fig2{grid-template-columns:minmax(0,1fr)}.ddx{grid-template-columns:repeat(2,minmax(0,1fr))}.fig2.ct figure{max-width:420px}.grid3{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.hero,.author,.scene,.fig2{grid-template-columns:minmax(0,1fr)}.ddx{grid-template-columns:repeat(2,minmax(0,1fr))}.vitals{grid-template-columns:repeat(3,minmax(0,1fr))}.fig2.ct figure{max-width:420px}.grid3{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.ddx,.vitals{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.arms,.checks{grid-template-columns:minmax(0,1fr)}.funnel div{width:100%!important}nav .links{width:100%}}
 </style>
 </head>
@@ -324,71 +324,8 @@ footer .sig{font:600 clamp(18px,2vw,22px)/1.3 Montserrat,sans-serif;color:var(--
 
     <div class="scene">
       <figure class="art">
-        <svg viewBox="0 0 800 520" role="img" aria-labelledby="cena">
-          <title id="cena">Ilustração: rodovia à noite, motocicleta caída no asfalto, capacete solto, carro parado com faróis acesos e ambulância chegando ao fundo.</title>
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05090F"/><stop offset="1" stop-color="#12365A"/></linearGradient>
-            <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2038"/><stop offset="1" stop-color="#071629"/></linearGradient>
-            <radialGradient id="siren" r=".5"><stop offset="0" stop-color="#74B6FF" stop-opacity=".95"/><stop offset="1" stop-color="#74B6FF" stop-opacity="0"/></radialGradient>
-            <radialGradient id="siren2" r=".5"><stop offset="0" stop-color="#ff6b5a" stop-opacity=".8"/><stop offset="1" stop-color="#ff6b5a" stop-opacity="0"/></radialGradient>
-            <linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFD371" stop-opacity=".55"/><stop offset="1" stop-color="#FFD371" stop-opacity="0"/></linearGradient>
-            <radialGradient id="lamp" r=".5"><stop offset="0" stop-color="#FFD371" stop-opacity=".6"/><stop offset="1" stop-color="#FFD371" stop-opacity="0"/></radialGradient>
-          </defs>
-          <rect width="800" height="520" fill="url(#sky)"/>
-          <g fill="#0B2038"><path d="M0 232 L60 214 L120 222 L190 196 L260 214 L330 200 L420 220 L500 190 L580 210 L660 198 L740 216 L800 206 L800 250 L0 250Z"/></g>
-          <g fill="#12365A" opacity=".8">
-            <rect x="520" y="170" width="18" height="70"/><rect x="542" y="150" width="24" height="90"/><rect x="570" y="182" width="16" height="58"/><rect x="600" y="160" width="20" height="80"/>
-          </g>
-          <g fill="#FFD371" opacity=".5"><rect x="546" y="160" width="3" height="3"/><rect x="556" y="176" width="3" height="3"/><rect x="604" y="172" width="3" height="3"/><rect x="524" y="186" width="3" height="3"/></g>
-          <path d="M0 250 H800 V520 H0Z" fill="url(#road)"/>
-          <path d="M330 250 L470 250 L800 470 L800 520 L0 520 L0 470Z" fill="#0d243d"/>
-          <path d="M398 250 L402 250 L418 520 L382 520Z" fill="none"/>
-          <g fill="#D4B477" opacity=".75"><path d="M398 262 L402 262 L404 280 L396 280Z"/><path d="M395 300 L405 300 L408 330 L392 330Z"/><path d="M391 362 L409 362 L414 410 L386 410Z"/><path d="M385 450 L415 450 L420 520 L380 520Z"/></g>
-          <path d="M330 250 L0 470" stroke="#B9CADB" stroke-opacity=".35" stroke-width="3"/>
-          <path d="M470 250 L800 470" stroke="#B9CADB" stroke-opacity=".35" stroke-width="3"/>
-          <!-- street lamp -->
-          <rect x="700" y="120" width="5" height="190" fill="#234D72"/><path d="M702 122 Q702 108 680 110" stroke="#234D72" stroke-width="5" fill="none"/><circle cx="676" cy="114" r="60" fill="url(#lamp)"/><circle cx="676" cy="114" r="5" fill="#FFD371"/>
-          <!-- ambulance -->
-          <g transform="translate(372 226)">
-            <circle cx="12" cy="0" r="34" fill="url(#siren)"/><circle cx="28" cy="0" r="26" fill="url(#siren2)"/>
-            <rect x="0" y="4" width="40" height="24" rx="3" fill="#F4F6F8"/><rect x="2" y="9" width="10" height="8" fill="#234D72"/><rect x="18" y="12" width="12" height="3" fill="#ff6b5a"/><rect x="22.5" y="8" width="3" height="11" fill="#ff6b5a"/>
-            <rect x="8" y="1" width="8" height="4" fill="#74B6FF"/><rect x="24" y="1" width="8" height="4" fill="#ff6b5a"/>
-          </g>
-          <!-- car with headlight beams -->
-          <path d="M564 330 L330 296 Q310 340 330 392 Z" fill="url(#beam)"/>
-          <g transform="translate(560 300)">
-            <path d="M0 52 L8 26 Q14 14 30 12 L62 10 Q78 -10 110 -12 L150 -12 Q172 -10 186 10 L210 14 Q224 18 226 32 L228 52Z" fill="#12365A"/>
-            <path d="M72 9 Q86 -6 108 -6 L118 -6 L118 9Z M126 -6 L148 -6 Q166 -4 176 9 L126 9Z" fill="#05090F" opacity=".85"/>
-            <path d="M0 52 L8 26 Q14 14 30 12 L62 10 Q78 -10 110 -12 L150 -12 Q172 -10 186 10 L210 14 Q224 18 226 32 L228 52Z" fill="none" stroke="#3A78B8" stroke-width="1.5"/>
-            <circle cx="46" cy="54" r="17" fill="#05090F"/><circle cx="46" cy="54" r="7" fill="#234D72"/><circle cx="186" cy="54" r="17" fill="#05090F"/><circle cx="186" cy="54" r="7" fill="#234D72"/>
-            <ellipse cx="6" cy="34" rx="6" ry="5" fill="#FFD371"/>
-          </g>
-          <!-- skid mark -->
-          <path d="M520 470 C 440 430, 380 420, 300 410" stroke="#05090F" stroke-width="7" fill="none" opacity=".7" stroke-linecap="round"/>
-          <!-- fallen motorcycle (side profile lying on asphalt) -->
-          <ellipse cx="250" cy="432" rx="140" ry="22" fill="#05090F" opacity=".6"/>
-          <g transform="translate(150 408) rotate(-6) scale(1 .62)">
-            <circle cx="20" cy="20" r="38" fill="#05090F" stroke="#234D72" stroke-width="6"/><circle cx="20" cy="20" r="12" fill="#3A78B8"/>
-            <circle cx="190" cy="20" r="38" fill="#05090F" stroke="#234D72" stroke-width="6"/><circle cx="190" cy="20" r="12" fill="#3A78B8"/>
-            <path d="M20 20 L70 -10 L130 -8 L160 -40" stroke="#B9CADB" stroke-width="6" fill="none" stroke-linecap="round"/>
-            <path d="M190 20 L160 -40" stroke="#B9CADB" stroke-width="7" stroke-linecap="round"/>
-            <path d="M60 -12 Q70 -40 110 -44 L150 -40 Q150 -16 132 -10Z" fill="#3A78B8"/>
-            <path d="M30 -20 Q40 -34 70 -32 L104 -30 L98 -16 L40 -14Z" fill="#12365A"/>
-            <path d="M150 -42 L176 -58" stroke="#F4F6F8" stroke-width="5" stroke-linecap="round"/>
-            <path d="M156 -44 L168 -20" stroke="#D4B477" stroke-width="3"/>
-            <ellipse cx="170" cy="-36" rx="7" ry="10" fill="#FFD371"/>
-          </g>
-          <!-- helmet -->
-          <g transform="translate(430 452)">
-            <ellipse cx="0" cy="16" rx="34" ry="7" fill="#05090F" opacity=".6"/>
-            <path d="M-30 12 Q-32 -26 4 -28 Q32 -28 34 4 L34 12Z" fill="#F4F6F8"/>
-            <path d="M6 -14 Q30 -12 32 6 L8 6Z" fill="#12365A"/>
-            <path d="M-26 -2 Q-10 -20 14 -22" stroke="#D4B477" stroke-width="2" fill="none"/>
-          </g>
-          <!-- debris -->
-          <g fill="#B9CADB" opacity=".6"><path d="M360 440 l6 -3 l2 5z"/><path d="M392 468 l8 2 l-4 4z"/><path d="M330 470 l5 -4 l3 6z"/></g>
-        </svg>
-        <figcaption>Ilustração própria. Nenhuma pessoa real está representada.</figcaption>
+        <img src="img/acidente-moto.webp" width="1600" height="700" alt="Motocicleta caída no asfalto de uma avenida, entre carros parados com faróis acesos, logo após um acidente.">
+        <figcaption>Foto ilustrativa, não é o paciente do caso. Foto: <a href="https://www.pexels.com/photo/motorcycle-lying-on-the-road-12002262/">Valentin Sarte / Pexels</a> (licença Pexels, uso livre). Placas desfocadas.</figcaption>
       </figure>
       <div class="vignette">
         <p class="kicker">Caso clínico fictício</p>
